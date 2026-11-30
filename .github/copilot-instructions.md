@@ -1,3 +1,5 @@
+# Instructions for Copilot
+
 This file provides guidance for Copilot when working on this Simplicité low code platform module.
 
 ## Project Overview

@@ -209,9 +209,6 @@ stateDiagram-v2
 
 * `printMustache`: HTML publication (using Mustache(R) templating) method
 * `printExcel`: Microsoft Excel(R) sheet publication method
-* `getUserKeyLabel`
-* `postLoad`
-* `canReference`
 
 `DemoContactHistoric` (Contact (hist.)) business object definition
 ------------------------------------------------------------------
@@ -390,15 +387,6 @@ stateDiagram-v2
 
 > Order business object
 
-### Implemented hooks
-
-* `isPrintTemplateEnable`
-* `getUserKeyLabel`
-* `postValidate`
-* `postUpdate`
-* `postSave`
-* `canReference`
-
 `DemoOrderHistoric` (Order (hist.)) business object definition
 --------------------------------------------------------------
 
@@ -563,10 +551,6 @@ state transition to _shipped_ status.
 * `increaseStock`: Increase stock action method
 * `decreaseStock`: Decrease stock action method
 * `printBrochure`: Microsoft Word(R) brochure publication method
-* `getUserKeyLabel`
-* `initAction`
-* `preSave`
-* `canReference`
 * `sendEmail`: Send product data in an email action method
 
 `DemoClient` (Customer) business object definition
@@ -621,13 +605,6 @@ His address is geolocalized using GoogleMaps&reg; API.
 ### Description (from code)
 
 > Customer business object
-
-### Implemented hooks
-
-* `getUserKeyLabel`
-* `postLoad`
-* `postValidate`
-* `preSave`
 
 ## Process: DemoOrderCreate
 

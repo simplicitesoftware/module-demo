@@ -286,7 +286,7 @@ DEMO_CTC_STATUS:
   C: Closed
 ```
 
-### State transitions (demoCtcStatus)
+### State transitions (demoCtcStatus) accessible to the current user
 
 ```yaml
 O: [P, C]
@@ -352,9 +352,6 @@ Contact business object
 ```yaml
 printMustache: HTML publication (using Mustache(R) templating) method
 printExcel: Microsoft Excel(R) sheet publication method
-getUserKeyLabel: ~
-postLoad: ~
-canReference: ~
 ```
 
 ---
@@ -498,7 +495,7 @@ DEMO_ORD_STATUS:
   C: Canceled status
 ```
 
-### State transitions (demoOrdStatus)
+### State transitions (demoOrdStatus) accessible to the current user
 
 ```yaml
 P: [V, H, C]
@@ -572,17 +569,6 @@ DemoOrder-C7:
 ### Description (from code)
 
 Order business object
-
-### Hooks
-
-```yaml
-isPrintTemplateEnable: ~
-getUserKeyLabel: ~
-postValidate: ~
-postUpdate: ~
-postSave: ~
-canReference: ~
-```
 
 ---
 
@@ -820,10 +806,6 @@ Product business object
 increaseStock: Increase stock action method
 decreaseStock: Decrease stock action method
 printBrochure: Microsoft Word(R) brochure publication method
-getUserKeyLabel: ~
-initAction: ~
-preSave: ~
-canReference: ~
 sendEmail: Send product data in an email action method
 ```
 
@@ -896,15 +878,6 @@ DEMO_CLI_TYPE:
 ### Description (from code)
 
 Customer business object
-
-### Hooks
-
-```yaml
-getUserKeyLabel: ~
-postLoad: ~
-postValidate: ~
-preSave: ~
-```
 
 ---
 
