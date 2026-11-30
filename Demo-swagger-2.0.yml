@@ -3705,9 +3705,9 @@ tags:
   description: Order
 - name: DemoOrderHistoric
   description: Order (hist.)
+- name: DemoProduct
+  description: Product
 - name: DemoSupplier
   description: Supplier
 - name: DemoProductHistoric
   description: Product (hist.)
-- name: DemoProduct
-  description: Product
