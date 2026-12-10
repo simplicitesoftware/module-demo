@@ -536,7 +536,7 @@
 	</data>
 	<data>
 		<prf_profile_id.grp_name>DEMO_ADMIN</prf_profile_id.grp_name>
-		<prf_group_id.grp_name>MCP_CLT_USER</prf_group_id.grp_name>
+		<prf_group_id.grp_name>AI_CLT_USER</prf_group_id.grp_name>
 		<row_module_id.mdl_name>Demo</row_module_id.mdl_name>
 	</data>
 	<data>
